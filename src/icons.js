@@ -1,0 +1,41 @@
+import {
+  Handshake,
+  Umbrella,
+  Cable,
+  Calculator,
+  Mountain,
+  Languages,
+  BadgeCheck,
+  HardHat,
+  BrainCircuit,
+  Trophy,
+  Users,
+  Cog,
+  HeartHandshake,
+  Monitor,
+  CodeXml,
+  Network,
+  ShieldCheck,
+} from 'lucide-react'
+
+// Icônes disponibles pour config.js. Pour en ajouter une : l'importer ici
+// depuis lucide-react (liste sur lucide.dev/icons) et l'ajouter à l'objet.
+export const icons = {
+  Handshake,
+  Umbrella,
+  Cable,
+  Calculator,
+  Mountain,
+  Languages,
+  BadgeCheck,
+  HardHat,
+  BrainCircuit,
+  Trophy,
+  Users,
+  Cog,
+  HeartHandshake,
+  Monitor,
+  CodeXml,
+  Network,
+  ShieldCheck,
+}
